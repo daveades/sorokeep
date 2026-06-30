@@ -1,0 +1,4 @@
+version: 2
+ignore-known-secrets: false
+paths-ignore:
+  - "tests/**"
